@@ -1,15 +1,37 @@
 # Hostel Management System (HMS) Web Application
 
-The Hostel Management System (HMS) is a Django-based web application designed to manage hostel operations efficiently. This application provides features for managing hostels, floors, rooms, beds, user registrations, and occupancy analytics.
+# Hostel Management System
+
+## Overview
+The Hostel Management System is a web-based application developed using Django and MySQL to simplify hostel administration and student record management.
 
 ## Features
+- Student Registration
+- Room Allocation
+- Hostel Management
+- Student Record Management
+- User Authentication
+- Admin Dashboard
 
-- **Dashboard**: Provides an overview of hostel statistics including total floors, rooms, beds, and active hostels.
-- **Hostel Management**: Allows adding, editing, and managing hostels with details such as name, address, organization, and branch.
-- **Floor and Room Management**: Admins can add floors and rooms to hostels, indicating the number of rooms per floor.
-- **Bed Allocation**: Users can allocate beds to students, ensuring efficient occupancy management.
-- **User Registration**: Allows registration of users/students into the hostel with details like hostel, floor, room, and bed.
-- **Analytics**: Provides analytics on hostel occupancy, bed utilization, and user distribution by organization and branch.
+## Technologies Used
+- Python
+- Django
+- MySQL
+- HTML
+- CSS
+- Bootstrap
+
+## Project Objectives
+- Automate hostel management activities
+- Maintain student information efficiently
+- Manage room allocation and availability
+- Improve administrative operations
+
+## Future Enhancements
+- Online Fee Management
+- Attendance Tracking
+- Notification System
+
 
 ## Installation
 
